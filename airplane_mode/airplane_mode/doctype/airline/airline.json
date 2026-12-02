@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "prompt",
+ "creation": "2026-08-28 15:48:11.498555",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_cfnr",
+  "founding_year",
+  "headquater",
+  "column_break_daqu",
+  "customer_care"
+ ],
+ "fields": [
+  {
+   "fieldname": "founding_year",
+   "fieldtype": "Int",
+   "label": "Founding Year",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "headquater",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Headquater ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_daqu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer_care",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Customer Care",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_cfnr",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Airplane",
+   "link_fieldname": "airline"
+  }
+ ],
+ "modified": "2026-09-02 15:44:33.502429",
+ "modified_by": "Administrator",
+ "module": "airplane mode",
+ "name": "airline",
+ "naming_rule": "Set by user",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
